@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>IndexedDB</title>
+  <style>
+    table { border-collapse: collapse; width: 600px; }
+    td, th { border: 1px solid #ccc; padding: 6px; }
+    .action { color: blue; cursor: pointer; margin-right: 8px; }
+  </style>
+</head>
+<body>
+
+<h3>Добавить запись</h3>
+<input id="name" placeholder="Имя">
+<input id="age" placeholder="Возраст">
+<button onclick="saveItem()">Сохранить</button>
+
+<h3>Таблица</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Имя</th>
+      <th>Возраст</th>
+      <th>Изменить</th>
+      <th>Удалить</th>
+    </tr>
+  </thead>
+  <tbody id="tbody"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
